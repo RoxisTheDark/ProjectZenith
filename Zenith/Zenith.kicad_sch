@@ -1,0 +1,205 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "f672fc14-4c64-4336-a154-20a6387a89d6")
+	(paper "A4")
+	(title_block
+		(title "Project ZENITH")
+		(date "2026-12-17")
+		(rev "0.0.1")
+		(company "Goblindustry")
+		(comment 1 "J. Roeling")
+	)
+	(lib_symbols)
+	(sheet
+		(at 109.22 30.48)
+		(size 50.8 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0a2b3347-93ce-4fff-b950-7a5dc1e77f28")
+		(property "Sheetname" "ESP32 Module"
+			(at 109.22 29.7684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "esp32.kicad_sch"
+			(at 109.22 81.8646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Zenith"
+				(path "/f672fc14-4c64-4336-a154-20a6387a89d6"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 187.96 40.64)
+		(size 43.18 48.26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0dbb8d30-a358-4ebb-9f7a-5f6029c5a217")
+		(property "Sheetname" "Pins and peripherals"
+			(at 187.96 39.9284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "peripherals.kicad_sch"
+			(at 187.96 89.4846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Zenith"
+				(path "/f672fc14-4c64-4336-a154-20a6387a89d6"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 38.1 114.3)
+		(size 54.61 60.96)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 0 1)
+		)
+		(uuid "51085da7-899f-4439-b632-5624ba798f74")
+		(property "Sheetname" "Power Supply"
+			(at 38.1 113.5884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "PWR.kicad_sch"
+			(at 38.1 175.8446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Zenith"
+				(path "/f672fc14-4c64-4336-a154-20a6387a89d6"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 33.02 30.48)
+		(size 68.58 58.42)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "94ddee86-4f2d-469f-a05e-8a4a6db365d1")
+		(property "Sheetname" "USB & USART"
+			(at 33.02 29.7684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "USB.kicad_sch"
+			(at 33.02 89.4846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Zenith"
+				(path "/f672fc14-4c64-4336-a154-20a6387a89d6"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
