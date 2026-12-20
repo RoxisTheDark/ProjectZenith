@@ -15,4 +15,6 @@
 	(lib (name "sensors") (type "KiCad") (uri "D:/Documents/KiCad_Library/my_kicad_lib/sensors.kicad_sym") (options "") (descr ""))
 	(lib (name "AP3015AKTR-G1") (type "KiCad") (uri "D:/Documents/KiCad_Library/Kibliotheek/AP3015AKTR-G1/AP3015AKTR-G1.kicad_sym") (options "") (descr ""))
 	(lib (name "CP2102N-A02-GQFN24") (type "KiCad") (uri "D:/Documents/KiCad_Library/Kibliotheek/CP2102N-A02-GQFN24/CP2102N-A02-GQFN24.kicad_sym") (options "") (descr ""))
+	(lib (name "MMSS8050-H-TP") (type "KiCad") (uri "D:/Documents/KiCad_Library/Kibliotheek/MMSS8050-H-TP/MMSS8050-H-TP.kicad_sym") (options "") (descr ""))
+	(lib (name "ESP32-S3-WROOM-1U-N16") (type "KiCad") (uri "D:/Documents/KiCad_Library/Kibliotheek/ESP32-S3-WROOM-1U-N16/ESP32-S3-WROOM-1U-N16.kicad_sym") (options "") (descr ""))
 )
