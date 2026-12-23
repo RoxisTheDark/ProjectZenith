@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Project ZENITH")
-		(date "2026-12-20")
-		(rev "0.0.2")
+		(date "2026-12-23")
+		(rev "0.0.3")
 		(company "Goblindustry")
 		(comment 1 "J. Roeling")
 	)
@@ -494,26 +494,24 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -0.762 18.288 0)
+			(property "Reference" "U2"
+				(at 0 20.32 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left bottom)
 				)
 			)
 			(property "Value" "MP28164GD-Z"
-				(at -7.874 15.748 0)
+				(at 0 17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left bottom)
 				)
 			)
 			(property "Footprint" "MP28164GD-Z:IC_MP28164GD-Z"
@@ -636,6 +634,16 @@
 					(justify bottom)
 				)
 			)
+			(property "Purpose" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "MP28164GD-Z_0_0"
 				(rectangle
 					(start -15.24 15.24)
@@ -756,7 +764,7 @@
 						)
 					)
 				)
-				(pin output line
+				(pin power_out line
 					(at 20.32 8.89 180)
 					(length 5.08)
 					(name "VOUT"
@@ -1117,6 +1125,12 @@
 		(uuid "9b16cd68-a108-4d15-8ba8-a2d889103e34")
 	)
 	(junction
+		(at 190.5 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a3c0e821-1191-44bb-a286-0358e1bf5cde")
+	)
+	(junction
 		(at 167.64 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1270,6 +1284,16 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 115.57) (xy 190.5 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "466bde77-07a9-4ffc-aade-14c00a659175")
+	)
+	(wire
+		(pts
 			(xy 111.76 120.65) (xy 121.92 120.65)
 		)
 		(stroke
@@ -1370,7 +1394,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 102.87) (xy 190.5 120.65)
+			(xy 190.5 102.87) (xy 190.5 115.57)
 		)
 		(stroke
 			(width 0)
@@ -1548,32 +1572,8 @@
 		)
 		(uuid "fc9d375d-1e11-4313-a1a5-24c7e1a6203b")
 	)
-	(global_label "VCC"
-		(shape bidirectional)
-		(at 111.76 101.6 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5d9d5659-6278-4498-a2a7-7ca14e6a13a7")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 104.0349 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "VCC"
-		(shape bidirectional)
+	(global_label "EXT_5V"
+		(shape input)
 		(at 96.52 88.9 180)
 		(fields_autoplaced yes)
 		(effects
@@ -1584,7 +1584,7 @@
 		)
 		(uuid "cc3e64b7-6bb2-494f-af1c-39a71a7939a3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 88.7949 88.9 0)
+			(at 86.943 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1596,7 +1596,7 @@
 			)
 		)
 	)
-	(global_label "VDD"
+	(global_label "VDD33"
 		(shape output)
 		(at 193.04 88.9 0)
 		(fields_autoplaced yes)
@@ -1608,7 +1608,7 @@
 		)
 		(uuid "eca221ec-8af4-4dac-b25e-b676aa4ec9fb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 199.6538 88.9 0)
+			(at 202.0728 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2143,6 +2143,85 @@
 			(project "Zenith"
 				(path "/f672fc14-4c64-4336-a154-20a6387a89d6/51085da7-899f-4439-b632-5624ba798f74"
 					(reference "#FLG05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 190.5 115.57 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "869493be-25da-491b-aab0-a9bf285d79b0")
+		(property "Reference" "#FLG07"
+			(at 192.405 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 194.31 115.5699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 190.5 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 190.5 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a72750f4-c234-4056-9443-0f7502032046")
+		)
+		(instances
+			(project "Zenith"
+				(path "/f672fc14-4c64-4336-a154-20a6387a89d6/51085da7-899f-4439-b632-5624ba798f74"
+					(reference "#FLG07")
 					(unit 1)
 				)
 			)

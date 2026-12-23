@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Project ZENITH")
-		(date "2026-12-20")
-		(rev "0.0.2")
+		(date "2026-12-23")
+		(rev "0.0.3")
 		(company "Goblindustry")
 		(comment 1 "J. Roeling")
 	)
@@ -1494,22 +1494,22 @@
 		)
 	)
 	(junction
-		(at 102.87 71.12)
+		(at 85.09 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "162f6612-64f7-4372-a0ad-d98bad932b77")
+		(uuid "b5a74d88-96a7-4df4-b90a-c1b9d0b43670")
 	)
 	(junction
-		(at 170.18 68.58)
+		(at 85.09 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "9d929814-d6cd-46d8-8f54-f3e110948229")
+		(uuid "c3fcf570-f470-4dc9-b214-d6aec0077af6")
 	)
 	(junction
-		(at 184.15 86.36)
+		(at 85.09 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a58048ba-f3be-461e-9c7e-25b4fa4d4951")
+		(uuid "d3187426-5bb6-47d4-801c-9a3bd7c608e3")
 	)
 	(wire
 		(pts
@@ -1523,103 +1523,93 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 71.12) (xy 121.92 71.12)
+			(xy 85.09 121.92) (xy 88.9 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0df3b255-3edc-4de2-8ac2-aa427a599f75")
+		(uuid "5d58b3f0-93a9-44e1-9969-bdc1acebce87")
 	)
 	(wire
 		(pts
-			(xy 152.4 68.58) (xy 170.18 68.58)
+			(xy 85.09 90.17) (xy 99.06 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1afdb88e-59bc-442c-940e-05f3e8b69da1")
+		(uuid "63d44810-bf17-4346-8bdf-5fe8abf21ea4")
 	)
 	(wire
 		(pts
-			(xy 170.18 86.36) (xy 184.15 86.36)
+			(xy 85.09 137.16) (xy 85.09 133.35)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "28a3fc38-4d07-4593-b1ce-c6cdf411bebc")
+		(uuid "74020d7a-0343-4b3b-b58a-6be48d0ebce0")
 	)
 	(wire
 		(pts
-			(xy 170.18 81.28) (xy 170.18 86.36)
+			(xy 99.06 90.17) (xy 99.06 85.09)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3b9cd08b-8076-4f1f-8299-4a9868a979f8")
+		(uuid "745dce02-cbd0-4e4d-a34e-6a9455a8098f")
 	)
 	(wire
 		(pts
-			(xy 170.18 68.58) (xy 184.15 68.58)
+			(xy 85.09 72.39) (xy 85.09 77.47)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "454a0cc8-4f56-4b5e-81ff-99f67c201358")
+		(uuid "94bb32a5-6bda-497b-920c-b2764df5f7bc")
 	)
 	(wire
 		(pts
-			(xy 102.87 67.31) (xy 102.87 71.12)
+			(xy 85.09 72.39) (xy 99.06 72.39)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6ba04833-c708-4187-90f7-ec7f65eb36ab")
+		(uuid "9b24c704-206b-4438-a18c-e0a5a083a4de")
 	)
 	(wire
 		(pts
-			(xy 170.18 68.58) (xy 170.18 73.66)
+			(xy 85.09 121.92) (xy 85.09 125.73)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "93877dbe-58d0-47b1-88ac-8128160a458b")
+		(uuid "c9bca91f-c3d6-4ba2-9e71-a44186953411")
 	)
 	(wire
 		(pts
-			(xy 102.87 85.09) (xy 102.87 82.55)
+			(xy 85.09 106.68) (xy 85.09 110.49)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c74cb289-fd87-4429-815c-0deebf229acd")
+		(uuid "dad14d08-2131-4989-a7f8-15509a31c62c")
 	)
 	(wire
 		(pts
-			(xy 184.15 68.58) (xy 184.15 73.66)
+			(xy 85.09 67.31) (xy 85.09 72.39)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cb1d397e-0331-4659-90af-d383f4ba9466")
-	)
-	(wire
-		(pts
-			(xy 184.15 86.36) (xy 184.15 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ea42f9c5-1acf-4e43-b438-f2e4de6eb688")
+		(uuid "e1b1ae61-48c4-41a2-8673-53e2da3ef754")
 	)
 	(wire
 		(pts
@@ -1633,13 +1623,33 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 71.12) (xy 102.87 74.93)
+			(xy 85.09 85.09) (xy 85.09 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f5186b99-2ee6-4f89-888c-3b80a206cca8")
+		(uuid "f41e165e-4f61-447b-8b67-6738a0a2fea5")
+	)
+	(wire
+		(pts
+			(xy 85.09 118.11) (xy 85.09 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f98223a1-3c33-4002-95d2-b07c6fccecd6")
+	)
+	(wire
+		(pts
+			(xy 99.06 72.39) (xy 99.06 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9b66e8d-3e3a-4c13-90e5-9d5500fff479")
 	)
 	(global_label "IO0"
 		(shape bidirectional)
@@ -1857,30 +1867,6 @@
 			)
 		)
 	)
-	(global_label "VDD"
-		(shape bidirectional)
-		(at 102.87 59.69 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3145bc75-8777-49c1-8bf5-916cda6f8395")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 102.87 51.9649 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "IO7"
 		(shape bidirectional)
 		(at 121.92 101.6 180)
@@ -1902,6 +1888,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "VDD33"
+		(shape bidirectional)
+		(at 85.09 106.68 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3835562d-9ffb-4fb7-a604-cd2d6e669ddc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 95.2341 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -1953,7 +1963,7 @@
 			)
 		)
 	)
-	(global_label "TDX0"
+	(global_label "TXD0"
 		(shape output)
 		(at 121.92 78.74 180)
 		(fields_autoplaced yes)
@@ -2094,6 +2104,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "VDD33"
+		(shape bidirectional)
+		(at 152.4 68.58 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7b1f37db-1b66-4283-98b9-454bc9174ac1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 162.5441 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -2241,30 +2275,6 @@
 			)
 		)
 	)
-	(global_label "VDD"
-		(shape bidirectional)
-		(at 184.15 68.58 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "9e880c96-a3b4-44ba-bf4a-4d6417eca47a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 184.15 60.8549 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "IO40"
 		(shape bidirectional)
 		(at 152.4 104.14 0)
@@ -2409,6 +2419,30 @@
 			)
 		)
 	)
+	(global_label "EN"
+		(shape bidirectional)
+		(at 88.9 121.92 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c1d61f00-2c33-431c-a1d8-2a55caecf694")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 95.476 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "IO17"
 		(shape bidirectional)
 		(at 152.4 78.74 0)
@@ -2422,6 +2456,54 @@
 		(uuid "cc8897c9-b553-4f5e-8c39-448fa61d946d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 160.8508 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "EN"
+		(shape bidirectional)
+		(at 121.92 71.12 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d33a479f-6748-4439-a7a1-00762517e210")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 115.344 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "VDD33"
+		(shape bidirectional)
+		(at 85.09 67.31 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e274feb5-7230-4488-bb52-dc6bf09aab79")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 95.2341 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2505,30 +2587,6 @@
 			)
 		)
 	)
-	(global_label "EN"
-		(shape bidirectional)
-		(at 114.3 71.12 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f2958914-cad8-4dc2-bb3f-6787642bb398")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 114.3 64.544 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "USB_D2+"
 		(shape bidirectional)
 		(at 152.4 86.36 0)
@@ -2574,84 +2632,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 102.87 85.09 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "256db9ba-e3aa-4373-9d7e-34ae53132f56")
-		(property "Reference" "#PWR019"
-			(at 102.87 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 102.87 90.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 102.87 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 102.87 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 102.87 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bb996b87-b925-4182-9e82-60358a42c710")
-		)
-		(instances
-			(project "Zenith"
-				(path "/f672fc14-4c64-4336-a154-20a6387a89d6/0a2b3347-93ce-4fff-b950-7a5dc1e77f28"
-					(reference "#PWR019")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -2734,89 +2714,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 102.87 78.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "338587d2-d468-4d7a-9b69-a538b7434e34")
-		(property "Reference" "C10"
-			(at 106.68 77.4699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF/50V(10%)"
-			(at 99.568 86.106 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 103.8352 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 102.87 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 102.87 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "6569a07e-1a62-4d66-b192-82b6a7c0b9b7")
-		)
-		(pin "1"
-			(uuid "642b71a1-320e-43fe-b659-e1dee366c4bf")
-		)
-		(instances
-			(project "Zenith"
-				(path "/f672fc14-4c64-4336-a154-20a6387a89d6/0a2b3347-93ce-4fff-b950-7a5dc1e77f28"
-					(reference "C10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
-		(at 184.15 86.36 0)
+		(at 85.09 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2825,9 +2724,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "399f762c-4549-4227-b706-9b2cb234cccf")
+		(uuid "5040359b-7a9a-446d-9a23-3459880e385c")
 		(property "Reference" "#PWR08"
-			(at 184.15 92.71 0)
+			(at 85.09 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2838,7 +2737,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 184.15 91.44 0)
+			(at 85.09 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2848,7 +2747,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 184.15 86.36 0)
+			(at 85.09 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2859,7 +2758,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 184.15 86.36 0)
+			(at 85.09 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2870,7 +2769,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 184.15 86.36 0)
+			(at 85.09 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2881,7 +2780,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "a0205071-6ef4-4e36-b9a8-4c4d7cea60ef")
+			(uuid "18fd821d-96ce-4c59-83f7-3e07c6ed8fa7")
 		)
 		(instances
 			(project "Zenith"
@@ -3223,8 +3122,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 102.87 63.5 0)
+		(lib_id "power:GND")
+		(at 85.09 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3233,31 +3132,30 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "ca8223e4-a0c5-4c9f-bee6-7ae467b52321")
-		(property "Reference" "R14"
-			(at 105.41 62.2299 0)
+		(uuid "6c271b1c-6596-4ede-9191-57f7dcfe06a3")
+		(property "Reference" "#PWR019"
+			(at 85.09 143.51 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "R"
-			(at 105.41 64.7699 0)
+		(property "Value" "GND"
+			(at 85.09 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 101.092 63.5 90)
+			(at 85.09 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3268,7 +3166,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 102.87 63.5 0)
+			(at 85.09 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3278,8 +3176,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 102.87 63.5 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 85.09 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3290,15 +3188,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "d5c03f32-4a95-4b28-a0f8-7efbacb3c950")
-		)
-		(pin "2"
-			(uuid "59dd9352-3538-4a4c-92c5-5993a888ff24")
+			(uuid "ef43050b-b459-4ca9-a9c2-2f1e3792145d")
 		)
 		(instances
 			(project "Zenith"
 				(path "/f672fc14-4c64-4336-a154-20a6387a89d6/0a2b3347-93ce-4fff-b950-7a5dc1e77f28"
-					(reference "R14")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -3306,7 +3201,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 184.15 77.47 0)
+		(at 99.06 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3314,9 +3209,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "db92d79b-a870-489a-978f-7286999ebc92")
+		(uuid "86c27081-e01a-4dbe-ac3a-c67068d7a59a")
 		(property "Reference" "C9"
-			(at 187.96 76.1999 0)
+			(at 102.87 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3327,7 +3222,7 @@
 			)
 		)
 		(property "Value" "22μf/10V(20%)"
-			(at 180.848 84.074 90)
+			(at 95.758 87.884 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3338,7 +3233,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 185.1152 81.28 0)
+			(at 100.0252 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3349,7 +3244,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 184.15 77.47 0)
+			(at 99.06 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3360,7 +3255,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 184.15 77.47 0)
+			(at 99.06 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3371,10 +3266,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "4835c0d2-31ef-4ee3-8db6-a6f25a9fdb8e")
+			(uuid "8e8a5c21-480f-4fe8-adf6-b68d8c9c83c1")
 		)
 		(pin "1"
-			(uuid "4d58b20a-36bb-4dd8-91bc-ad14edee5405")
+			(uuid "9c563d4d-9b21-4a62-a719-b32b90af2773")
 		)
 		(instances
 			(project "Zenith"
@@ -3387,7 +3282,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 170.18 77.47 0)
+		(at 85.09 129.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3395,9 +3290,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "e123cfb1-ab3c-44fd-85c2-59c221142fd8")
-		(property "Reference" "C8"
-			(at 173.99 76.1999 0)
+		(uuid "9cc3e13c-3801-4914-b2f8-d4e237a59f49")
+		(property "Reference" "C10"
+			(at 88.9 128.2699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3408,7 +3303,7 @@
 			)
 		)
 		(property "Value" "100nF/50V(10%)"
-			(at 166.878 84.836 90)
+			(at 81.788 136.906 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3419,7 +3314,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 171.1452 81.28 0)
+			(at 86.0552 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3430,7 +3325,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 170.18 77.47 0)
+			(at 85.09 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3441,7 +3336,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 170.18 77.47 0)
+			(at 85.09 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3452,15 +3347,178 @@
 			)
 		)
 		(pin "2"
-			(uuid "cd690847-e56d-4d5b-967a-537999e33bca")
+			(uuid "ebc67f0d-4568-4fe0-a2f4-ae9d948cb64a")
 		)
 		(pin "1"
-			(uuid "edd504ae-ea7d-401c-9c23-5d4c48fbd8e5")
+			(uuid "8e6bbf5c-134c-45df-a259-9feeb9a29348")
+		)
+		(instances
+			(project "Zenith"
+				(path "/f672fc14-4c64-4336-a154-20a6387a89d6/0a2b3347-93ce-4fff-b950-7a5dc1e77f28"
+					(reference "C10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 85.09 81.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ccf326fa-40e4-4a13-8e4e-f63b8ede4a16")
+		(property "Reference" "C8"
+			(at 88.9 80.0099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF/50V(10%)"
+			(at 81.788 88.646 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 86.0552 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 85.09 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 85.09 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c4028c64-5a56-4daa-9343-95d9ffcd0015")
+		)
+		(pin "1"
+			(uuid "cecd1dc2-8a6b-4586-aa45-93fa32cbfd54")
 		)
 		(instances
 			(project "Zenith"
 				(path "/f672fc14-4c64-4336-a154-20a6387a89d6/0a2b3347-93ce-4fff-b950-7a5dc1e77f28"
 					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 85.09 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f14a86bc-e974-4a14-b4cb-9541f6510ebe")
+		(property "Reference" "R14"
+			(at 87.63 113.0299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "R"
+			(at 87.63 115.5699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.312 114.3 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 85.09 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 85.09 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "561e6cdf-804e-46fa-acf7-b228e588677d")
+		)
+		(pin "2"
+			(uuid "059ae404-9f99-4cc0-bc90-318caf0d80ea")
+		)
+		(instances
+			(project "Zenith"
+				(path "/f672fc14-4c64-4336-a154-20a6387a89d6/0a2b3347-93ce-4fff-b950-7a5dc1e77f28"
+					(reference "R14")
 					(unit 1)
 				)
 			)
