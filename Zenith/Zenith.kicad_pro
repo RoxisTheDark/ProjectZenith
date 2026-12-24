@@ -243,7 +243,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "0.0.3"
+      "sch_revision": "0.0.4"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -263,24 +263,7 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [
-      [
-        "lib_symbol_mismatch|1422400|977900|2d6cf8f2-7fde-478c-88e0-fa2fa3c0ba1f|00000000-0000-0000-0000-000000000000|||",
-        "Changed symbol for easier placement"
-      ],
-      [
-        "lib_symbol_mismatch|1701800|584200|0d74c11b-01a5-4cea-9e81-4e85fa9ff1b6|00000000-0000-0000-0000-000000000000|||",
-        "Changed symbol for easier placement"
-      ],
-      [
-        "lib_symbol_mismatch|965200|1371600|13ffcbdb-7123-44fb-85dc-2f8f15b483ef|00000000-0000-0000-0000-000000000000|||",
-        "Changed symbol for easier placement"
-      ],
-      [
-        "lib_symbol_mismatch|965200|660400|fbaa6fd3-7182-4785-bc8e-90cf6681e45d|00000000-0000-0000-0000-000000000000|||",
-        "Changed symbol for easier placement"
-      ]
-    ],
+    "erc_exclusions": [],
     "meta": {
       "version": 0
     },
@@ -537,28 +520,42 @@
         "line_style": 0,
         "name": "GND",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 3,
+        "priority": 5,
         "schematic_color": "rgb(0, 0, 0)",
         "tuning_profile": ""
       },
       {
         "name": "GPIO",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
+        "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "tuning_profile": ""
       },
       {
         "name": "PWR",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgb(221, 133, 0)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "SCL",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgb(0, 0, 132)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "SDA",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgb(0, 132, 132)",
         "tuning_profile": ""
       },
       {
         "name": "USB",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 2,
+        "priority": 4,
         "schematic_color": "rgb(132, 0, 132)",
         "tuning_profile": ""
       }
@@ -596,6 +593,14 @@
       {
         "netclass": "USB",
         "pattern": "*XD0"
+      },
+      {
+        "netclass": "SCL",
+        "pattern": "SCL"
+      },
+      {
+        "netclass": "SDA",
+        "pattern": "SDA"
       }
     ]
   },
@@ -759,6 +764,12 @@
         },
         {
           "group_by": false,
+          "label": "JCLPCB Part #",
+          "name": "JCLPCB Part #",
+          "show": true
+        },
+        {
+          "group_by": false,
           "label": "Manufacturer_Part_Number",
           "name": "Manufacturer_Part_Number",
           "show": true
@@ -779,7 +790,7 @@
           "group_by": false,
           "label": "Manufacturer_Name",
           "name": "Manufacturer_Name",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
@@ -840,6 +851,120 @@
           "label": "ARROW_PART_NUMBER",
           "name": "ARROW_PART_NUMBER",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "B_MIN",
+          "name": "B_MIN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "B_NOM",
+          "name": "B_NOM",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PIN_COUNT_D",
+          "name": "PIN_COUNT_D",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PIN_COUNT_E",
+          "name": "PIN_COUNT_E",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "D2_NOM",
+          "name": "D2_NOM",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "L_NOM",
+          "name": "L_NOM",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "ENOM",
+          "name": "ENOM",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "D_MAX",
+          "name": "D_MAX",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "E_NOM",
+          "name": "E_NOM",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "D_NOM",
+          "name": "D_NOM",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "B_MAX",
+          "name": "B_MAX",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "E2_NOM",
+          "name": "E2_NOM",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "A_MAX",
+          "name": "A_MAX",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "L_MAX",
+          "name": "L_MAX",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "DigiKey_Part_Number",
+          "name": "DigiKey_Part_Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "D_MIN",
+          "name": "D_MIN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "E_MAX",
+          "name": "E_MAX",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "E_MIN",
+          "name": "E_MIN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "L_MIN",
+          "name": "L_MIN",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -890,7 +1015,7 @@
         "uuid": "f672fc14-4c64-4336-a154-20a6387a89d6"
       }
     ],
-    "used_designators": "#FLG1-7,#PWR1-26,C1-14,D1-2,IC1-5,J1-4,L1,Q1-2,R1-18,SW1-2,U1-5",
+    "used_designators": "#FLG1-7,#PWR1-26,C1-14,D1-2,IC1-5,J1-4,L1,Q1-2,R1-18,S1,SW1-2,U1-5",
     "variants": []
   },
   "sheets": [

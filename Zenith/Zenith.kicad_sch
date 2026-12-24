@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Project ZENITH")
-		(date "2026-12-23")
-		(rev "0.0.3")
+		(date "2026-12-24")
+		(rev "0.0.4")
 		(company "Goblindustry")
 		(comment 1 "J. Roeling")
 	)

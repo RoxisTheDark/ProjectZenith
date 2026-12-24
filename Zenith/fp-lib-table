@@ -19,4 +19,6 @@
 	(lib (name "MP28164GD-Z") (type "KiCad") (uri "D:/Documents/KiCad_Library/Kibliotheek/MP28164GD-Z") (options "") (descr ""))
 	(lib (name "SS14") (type "KiCad") (uri "D:/Documents/KiCad_Library/Kibliotheek/SS14") (options "") (descr ""))
 	(lib (name "USBLC6-2SC6") (type "KiCad") (uri "D:/Documents/KiCad_Library/Kibliotheek/USBLC6-2SC6") (options "") (descr ""))
+	(lib (name "CP2102N-A02-GQFN24R") (type "KiCad") (uri "D:/Documents/KiCad_Library/Kibliotheek/CP2102N-A02-GQFN24R") (options "") (descr ""))
+	(lib (name "4-1437565-1") (type "KiCad") (uri "D:/Documents/KiCad_Library/Kibliotheek/4-1437565-1") (options "") (descr ""))
 )

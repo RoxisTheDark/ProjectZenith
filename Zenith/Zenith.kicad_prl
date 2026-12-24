@@ -127,11 +127,11 @@
       "images": false,
       "labels": true,
       "lockedItems": false,
-      "otherItems": false,
+      "otherItems": true,
       "pins": false,
       "ruleAreas": false,
       "symbols": true,
-      "text": false,
+      "text": true,
       "wires": true
     }
   }

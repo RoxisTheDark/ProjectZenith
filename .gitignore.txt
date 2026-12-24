@@ -1,1 +1,1 @@
-/Zenith/.history
+./Zenith/.history

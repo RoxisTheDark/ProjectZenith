@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Project ZENITH")
-		(date "2026-12-23")
-		(rev "0.0.3")
+		(date "2026-12-24")
+		(rev "0.0.4")
 		(company "Goblindustry")
 		(comment 1 "J. Roeling")
 	)
@@ -2725,7 +2725,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5040359b-7a9a-446d-9a23-3459880e385c")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR05"
 			(at 85.09 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -2785,7 +2785,7 @@
 		(instances
 			(project "Zenith"
 				(path "/f672fc14-4c64-4336-a154-20a6387a89d6/0a2b3347-93ce-4fff-b950-7a5dc1e77f28"
-					(reference "#PWR08")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -2803,7 +2803,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5557ab70-25ce-44a0-a6e8-8a0f425bbf3d")
-		(property "Reference" "U1"
+		(property "Reference" "U5"
 			(at 137.16 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2965,6 +2965,94 @@
 				)
 			)
 		)
+		(property "JCLPCB Part #" "C2980298"
+			(at 137.16 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ARROW_PART_NUMBER" ""
+			(at 137.16 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ARROW_PRICE-STOCK" ""
+			(at 137.16 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HEIGHT" ""
+			(at 137.16 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_NAME" ""
+			(at 137.16 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER_PART_NUMBER" ""
+			(at 137.16 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER_PRICE-STOCK" ""
+			(at 137.16 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "ESP32-S3-WROOM-1U-N16"
+			(at 137.16 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "25"
 			(uuid "1d2319d8-3035-41ba-81db-3319e46dbca0")
 		)
@@ -3115,7 +3203,7 @@
 		(instances
 			(project "Zenith"
 				(path "/f672fc14-4c64-4336-a154-20a6387a89d6/0a2b3347-93ce-4fff-b950-7a5dc1e77f28"
-					(reference "U1")
+					(reference "U5")
 					(unit 1)
 				)
 			)
@@ -3133,7 +3221,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6c271b1c-6596-4ede-9191-57f7dcfe06a3")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR06"
 			(at 85.09 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -3193,7 +3281,7 @@
 		(instances
 			(project "Zenith"
 				(path "/f672fc14-4c64-4336-a154-20a6387a89d6/0a2b3347-93ce-4fff-b950-7a5dc1e77f28"
-					(reference "#PWR019")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -3210,7 +3298,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "86c27081-e01a-4dbe-ac3a-c67068d7a59a")
-		(property "Reference" "C9"
+		(property "Reference" "C11"
 			(at 102.87 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3232,7 +3320,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
 			(at 100.0252 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -3265,6 +3353,94 @@
 				)
 			)
 		)
+		(property "JCLPCB Part #" "C86295"
+			(at 99.06 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL10A226MP8NUNE"
+			(at 99.06 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ARROW_PART_NUMBER" ""
+			(at 99.06 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ARROW_PRICE-STOCK" ""
+			(at 99.06 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HEIGHT" ""
+			(at 99.06 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_NAME" ""
+			(at 99.06 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER_PART_NUMBER" ""
+			(at 99.06 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER_PRICE-STOCK" ""
+			(at 99.06 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8e8a5c21-480f-4fe8-adf6-b68d8c9c83c1")
 		)
@@ -3274,7 +3450,7 @@
 		(instances
 			(project "Zenith"
 				(path "/f672fc14-4c64-4336-a154-20a6387a89d6/0a2b3347-93ce-4fff-b950-7a5dc1e77f28"
-					(reference "C9")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -3313,7 +3489,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_01005_0402Metric"
 			(at 86.0552 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -3336,6 +3512,94 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 85.09 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCLPCB Part #" "C1581"
+			(at 85.09 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "0402F104M500NT"
+			(at 85.09 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ARROW_PART_NUMBER" ""
+			(at 85.09 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ARROW_PRICE-STOCK" ""
+			(at 85.09 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HEIGHT" ""
+			(at 85.09 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_NAME" ""
+			(at 85.09 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER_PART_NUMBER" ""
+			(at 85.09 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER_PRICE-STOCK" ""
 			(at 85.09 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -3372,7 +3636,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ccf326fa-40e4-4a13-8e4e-f63b8ede4a16")
-		(property "Reference" "C8"
+		(property "Reference" "C9"
 			(at 88.9 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3394,7 +3658,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_01005_0402Metric"
 			(at 86.0552 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -3427,6 +3691,94 @@
 				)
 			)
 		)
+		(property "JCLPCB Part #" "C1581"
+			(at 85.09 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "0402F104M500NT"
+			(at 85.09 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ARROW_PART_NUMBER" ""
+			(at 85.09 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ARROW_PRICE-STOCK" ""
+			(at 85.09 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HEIGHT" ""
+			(at 85.09 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_NAME" ""
+			(at 85.09 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER_PART_NUMBER" ""
+			(at 85.09 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER_PRICE-STOCK" ""
+			(at 85.09 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c4028c64-5a56-4daa-9343-95d9ffcd0015")
 		)
@@ -3436,7 +3788,7 @@
 		(instances
 			(project "Zenith"
 				(path "/f672fc14-4c64-4336-a154-20a6387a89d6/0a2b3347-93ce-4fff-b950-7a5dc1e77f28"
-					(reference "C8")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -3454,7 +3806,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f14a86bc-e974-4a14-b4cb-9541f6510ebe")
-		(property "Reference" "R14"
+		(property "Reference" "R15"
 			(at 87.63 113.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3465,7 +3817,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10k (5%)"
 			(at 87.63 115.5699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3476,7 +3828,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_01005_0402Metric"
 			(at 83.312 114.3 90)
 			(hide yes)
 			(show_name no)
@@ -3509,6 +3861,94 @@
 				)
 			)
 		)
+		(property "JCLPCB Part #" "C173683"
+			(at 85.09 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ARROW_PART_NUMBER" ""
+			(at 85.09 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ARROW_PRICE-STOCK" ""
+			(at 85.09 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HEIGHT" ""
+			(at 85.09 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_NAME" ""
+			(at 85.09 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER_PART_NUMBER" ""
+			(at 85.09 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER_PRICE-STOCK" ""
+			(at 85.09 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RCT0210KFLF"
+			(at 85.09 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "561e6cdf-804e-46fa-acf7-b228e588677d")
 		)
@@ -3518,7 +3958,7 @@
 		(instances
 			(project "Zenith"
 				(path "/f672fc14-4c64-4336-a154-20a6387a89d6/0a2b3347-93ce-4fff-b950-7a5dc1e77f28"
-					(reference "R14")
+					(reference "R15")
 					(unit 1)
 				)
 			)
