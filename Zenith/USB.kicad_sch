@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Project ZENITH")
-		(date "2026-12-24")
-		(rev "0.0.4")
+		(date "2026-12-28")
+		(rev "0.1.1")
 		(company "Goblindustry")
 		(comment 1 "J. Roeling")
 	)
@@ -907,6 +907,26 @@
 						)
 					)
 					(number "25"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(symbol "CP2102N-A02-GQFN24R_1_1"
+				(pin no_connect line
+					(at 22.86 -15.24 180)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "10"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -10121,6 +10141,9 @@
 		)
 		(pin "13"
 			(uuid "aed48387-6134-4dde-9a75-72c53ab3d0ff")
+		)
+		(pin "10"
+			(uuid "8d6f3c83-a836-46c6-a903-35ff8b12bc14")
 		)
 		(instances
 			(project "Zenith"
