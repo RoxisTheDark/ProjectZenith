@@ -21,4 +21,5 @@
 	(lib (name "passive") (type "KiCad") (uri "${AMY}/passive.kicad_sym") (options "") (descr ""))
 	(lib (name "power_IC") (type "KiCad") (uri "${AMY}/power_IC.kicad_sym") (options "") (descr ""))
 	(lib (name "sensors") (type "KiCad") (uri "${AMY}/sensors.kicad_sym") (options "") (descr ""))
+	(lib (name "TS-1088-AR02016") (type "KiCad") (uri "C:/Users/joris/Documents/KiCad_Library/Kibliotheek/TS-1088-AR02016/TS-1088-AR02016.kicad_sym") (options "") (descr ""))
 )

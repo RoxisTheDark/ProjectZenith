@@ -1491,7 +1491,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "KMR231GLFS:KMR231GLFS"
+		(symbol "TS-1088-AR02016:TS-1088-AR02016"
 			(pin_names
 				(offset 1.016)
 			)
@@ -1501,7 +1501,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "S"
-				(at -7.62 5.08 0)
+				(at -2.54 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1511,18 +1511,18 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "KMR231GLFS"
-				(at -7.62 -7.62 0)
+			(property "Value" "TS-1088-AR02016"
+				(at -2.54 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left bottom)
+					(justify left top)
 				)
 			)
-			(property "Footprint" "KMR231GLFS:SW4SMD_63X161LS"
+			(property "Footprint" "TS-1088-AR02016:SW_TS-1088-AR02016"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1534,7 +1534,7 @@
 					(justify bottom)
 				)
 			)
-			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/KMR231GLFS_C&K.pdf"
+			(property "Datasheet" "https://snapeda.s3.amazonaws.com/datasheets/2304140030_XUNPU-TS-1088-AR02016_C720477.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1546,7 +1546,7 @@
 					(justify bottom)
 				)
 			)
-			(property "Description" "Tactile Switch SPST-NO Top Actuated Surface Mount"
+			(property "Description" "50mA 4mm 100MΩ 100,000 Times 12V 160gf 3mm 2mm Round Button Vertical welding SPST SMD Tactile Switches ROHS"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1558,7 +1558,7 @@
 					(justify bottom)
 				)
 			)
-			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/KMR231GLFS_C&K.pdf"
+			(property "DATASHEET_URL" "https://snapeda.s3.amazonaws.com/datasheets/2304140030_XUNPU-TS-1088-AR02016_C720477.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1570,7 +1570,7 @@
 					(justify bottom)
 				)
 			)
-			(property "MANUFACTURER" "C&K"
+			(property "MANUFACTURER" "Xunpu"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1582,7 +1582,7 @@
 					(justify bottom)
 				)
 			)
-			(property "MPN" "KMR231GLFS"
+			(property "MAXIMUM_PACKAGE_HEIGHT" "2.0 mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1594,7 +1594,7 @@
 					(justify bottom)
 				)
 			)
-			(property "SOURCE_URL" "https://www.snapeda.com/parts/KMR231GLFS/C%2526K/view-part/"
+			(property "MPN" "TS-1088-AR02016"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1606,24 +1606,49 @@
 					(justify bottom)
 				)
 			)
-			(symbol "KMR231GLFS_0_0"
-				(rectangle
-					(start -7.62 -5.08)
-					(end 7.62 5.08)
-					(stroke
-						(width 0.254)
-						(type default)
+			(property "Package" "Package"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
 					)
-					(fill
-						(type background)
-					)
+					(justify bottom)
 				)
+			)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/TS-1088-AR02016/Xunpu/view-part/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "STANDARD" "Manufacturer Recommendations"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "TS-1088-AR02016_0_0"
 				(polyline
 					(pts
-						(xy -5.08 1.27) (xy -5.08 0)
+						(xy -2.54 0) (xy -5.08 0)
 					)
 					(stroke
-						(width 0.254)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -1632,10 +1657,21 @@
 				)
 				(polyline
 					(pts
-						(xy -5.08 0) (xy -5.08 -1.27)
+						(xy -2.54 0) (xy 2.794 2.1336)
 					)
 					(stroke
-						(width 0.254)
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 0)
+					(radius 0.3302)
+					(stroke
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -1644,92 +1680,20 @@
 				)
 				(polyline
 					(pts
-						(xy -5.08 0) (xy -2.54 0)
+						(xy 5.08 0) (xy 2.921 0)
 					)
 					(stroke
-						(width 0.254)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy -2.54 1.27) (xy 0 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.27) (xy 2.54 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 1.27) (xy 5.08 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 0) (xy 2.54 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 0) (xy 5.08 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin bidirectional line
-					(at -12.7 2.54 0)
-					(length 5.08)
-					(name "1"
+				(pin passive line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name ""
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1744,10 +1708,10 @@
 						)
 					)
 				)
-				(pin bidirectional line
-					(at 12.7 2.54 180)
-					(length 5.08)
-					(name "2"
+				(pin passive line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name ""
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1755,42 +1719,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -12.7 -2.54 0)
-					(length 5.08)
-					(name "3"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 12.7 -2.54 180)
-					(length 5.08)
-					(name "4"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "4"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -2576,22 +2504,6 @@
 		(uuid "1521ad1a-8138-4fa3-b99a-f074851ceedd")
 	)
 	(no_connect
-		(at 226.06 115.57)
-		(uuid "1e8b41ad-314f-49d0-9bd6-81ebec248598")
-	)
-	(no_connect
-		(at 200.66 115.57)
-		(uuid "645c4831-c1bd-42a0-a89f-b5fd908d8d90")
-	)
-	(no_connect
-		(at 182.88 115.57)
-		(uuid "83db2561-44ab-44ba-9d1d-6738a4722823")
-	)
-	(no_connect
-		(at 157.48 115.57)
-		(uuid "a1d07bea-2159-4773-8205-40708f548844")
-	)
-	(no_connect
 		(at 109.22 86.36)
 		(uuid "edf1f9b5-f634-4672-89cc-38c5464089bd")
 	)
@@ -2707,7 +2619,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 120.65) (xy 187.96 133.35)
+			(xy 177.8 120.65) (xy 177.8 133.35)
 		)
 		(stroke
 			(width 0)
@@ -2757,7 +2669,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 133.35) (xy 166.37 133.35)
+			(xy 152.4 133.35) (xy 161.29 133.35)
 		)
 		(stroke
 			(width 0)
@@ -2847,7 +2759,7 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 133.35) (xy 231.14 133.35)
+			(xy 212.09 133.35) (xy 220.98 133.35)
 		)
 		(stroke
 			(width 0)
@@ -3007,7 +2919,7 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 120.65) (xy 231.14 133.35)
+			(xy 220.98 120.65) (xy 220.98 133.35)
 		)
 		(stroke
 			(width 0)
@@ -3047,7 +2959,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 120.65) (xy 182.88 120.65)
+			(xy 177.8 120.65) (xy 172.72 120.65)
 		)
 		(stroke
 			(width 0)
@@ -3057,7 +2969,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 133.35) (xy 187.96 133.35)
+			(xy 168.91 133.35) (xy 177.8 133.35)
 		)
 		(stroke
 			(width 0)
@@ -3147,7 +3059,7 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 120.65) (xy 226.06 120.65)
+			(xy 220.98 120.65) (xy 215.9 120.65)
 		)
 		(stroke
 			(width 0)
@@ -3217,7 +3129,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 133.35) (xy 209.55 133.35)
+			(xy 195.58 133.35) (xy 204.47 133.35)
 		)
 		(stroke
 			(width 0)
@@ -3323,7 +3235,7 @@
 	)
 	(global_label "IO0"
 		(shape bidirectional)
-		(at 187.96 120.65 90)
+		(at 177.8 120.65 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3333,7 +3245,7 @@
 		)
 		(uuid "18a9438a-c49b-4d96-aa91-8b2e7b960ea6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 187.96 113.4087 90)
+			(at 177.8 113.4087 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3755,7 +3667,7 @@
 	)
 	(global_label "EN"
 		(shape bidirectional)
-		(at 231.14 120.65 90)
+		(at 220.98 120.65 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3765,7 +3677,7 @@
 		)
 		(uuid "8bfc7e10-30d8-436b-8cc6-c3ddbde61539")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 231.14 114.074 90)
+			(at 220.98 114.074 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4356,165 +4268,6 @@
 		)
 	)
 	(symbol
-		(lib_id "KMR231GLFS:KMR231GLFS")
-		(at 170.18 118.11 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "07530179-1f81-439b-bf45-42fa13663fa2")
-		(property "Reference" "S1"
-			(at 170.18 107.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "KMR231GLFS"
-			(at 170.18 110.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "KMR231GLFS:SW4SMD_63X161LS"
-			(at 170.18 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/KMR231GLFS_C&K.pdf"
-			(at 170.18 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Description" "Tactile Switch SPST-NO Top Actuated Surface Mount"
-			(at 170.18 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/KMR231GLFS_C&K.pdf"
-			(at 170.18 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "C&K"
-			(at 170.18 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "KMR231GLFS"
-			(at 170.18 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/KMR231GLFS/C%2526K/view-part/"
-			(at 170.18 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "JCLPCB Part #" "C99271"
-			(at 170.18 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Part_Number" "KMR231GLFS"
-			(at 170.18 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "2fa0ace2-790f-445d-bdbb-118c84729ab4")
-		)
-		(pin "1"
-			(uuid "43aafde7-b5f8-48ee-a2fc-a6ea2980be9e")
-		)
-		(pin "3"
-			(uuid "aa93cb34-9261-4f90-923e-f5dfb6b9596d")
-		)
-		(pin "4"
-			(uuid "4d9c4eff-868d-44ef-b8e2-25fa83f343bd")
-		)
-		(instances
-			(project "Zenith"
-				(path "/f672fc14-4c64-4336-a154-20a6387a89d6/0dbb8d30-a358-4ebb-9f7a-5f6029c5a217"
-					(reference "S1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 195.58 137.16 0)
 		(unit 1)
@@ -4665,165 +4418,6 @@
 			(project "Zenith"
 				(path "/f672fc14-4c64-4336-a154-20a6387a89d6/0dbb8d30-a358-4ebb-9f7a-5f6029c5a217"
 					(reference "#PWR09")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "KMR231GLFS:KMR231GLFS")
-		(at 213.36 118.11 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2f61dde6-fa2b-4490-a21f-cb3f25a33ba4")
-		(property "Reference" "S2"
-			(at 213.36 107.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "KMR231GLFS"
-			(at 213.36 110.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "KMR231GLFS:SW4SMD_63X161LS"
-			(at 213.36 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/KMR231GLFS_C&K.pdf"
-			(at 213.36 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Description" "Tactile Switch SPST-NO Top Actuated Surface Mount"
-			(at 213.36 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/KMR231GLFS_C&K.pdf"
-			(at 213.36 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "C&K"
-			(at 213.36 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "KMR231GLFS"
-			(at 213.36 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/KMR231GLFS/C%2526K/view-part/"
-			(at 213.36 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "JCLPCB Part #" "C99271"
-			(at 213.36 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Part_Number" "KMR231GLFS"
-			(at 213.36 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "82bacd44-fc3b-4b9d-946c-c0e43c469f3f")
-		)
-		(pin "1"
-			(uuid "7087c463-45ef-4978-8164-39c2cf28e27f")
-		)
-		(pin "3"
-			(uuid "20edee42-135d-46e3-96b0-bf97521e0ac2")
-		)
-		(pin "4"
-			(uuid "d378f78e-e27c-413f-8241-e0db07eb3d12")
-		)
-		(instances
-			(project "Zenith"
-				(path "/f672fc14-4c64-4336-a154-20a6387a89d6/0dbb8d30-a358-4ebb-9f7a-5f6029c5a217"
-					(reference "S2")
 					(unit 1)
 				)
 			)
@@ -5675,6 +5269,173 @@
 			(project "Zenith"
 				(path "/f672fc14-4c64-4336-a154-20a6387a89d6/0dbb8d30-a358-4ebb-9f7a-5f6029c5a217"
 					(reference "R18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TS-1088-AR02016:TS-1088-AR02016")
+		(at 208.28 120.65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "795032fd-58d3-4698-bce8-c9d2e9e4f549")
+		(property "Reference" "S2"
+			(at 208.28 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TS-1088-AR02016"
+			(at 208.28 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TS-1088-AR02016:SW_TS-1088-AR02016"
+			(at 208.28 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://snapeda.s3.amazonaws.com/datasheets/2304140030_XUNPU-TS-1088-AR02016_C720477.pdf"
+			(at 208.28 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "50mA 4mm 100MΩ 100,000 Times 12V 160gf 3mm 2mm Round Button Vertical welding SPST SMD Tactile Switches ROHS"
+			(at 208.28 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://snapeda.s3.amazonaws.com/datasheets/2304140030_XUNPU-TS-1088-AR02016_C720477.pdf"
+			(at 208.28 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Xunpu"
+			(at 208.28 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "2.0 mm"
+			(at 208.28 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "TS-1088-AR02016"
+			(at 208.28 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "Package"
+			(at 208.28 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS-1088-AR02016/Xunpu/view-part/"
+			(at 208.28 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 208.28 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "1"
+			(uuid "85afb339-1d0b-455a-9617-055d26b21c83")
+		)
+		(pin "2"
+			(uuid "9d64168c-1973-4e1f-affb-7c94a3312418")
+		)
+		(instances
+			(project "Zenith"
+				(path "/f672fc14-4c64-4336-a154-20a6387a89d6/0dbb8d30-a358-4ebb-9f7a-5f6029c5a217"
+					(reference "S2")
 					(unit 1)
 				)
 			)
@@ -6872,7 +6633,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 170.18 133.35 90)
+		(at 165.1 133.35 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6880,10 +6641,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "bcf50bf0-e185-4f54-960f-9cee9a09d7ce")
 		(property "Reference" "C13"
-			(at 170.18 125.73 90)
+			(at 165.1 125.73 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6893,7 +6653,7 @@
 			)
 		)
 		(property "Value" "100nF/50V (10%) (NC)"
-			(at 170.18 128.27 90)
+			(at 165.1 128.27 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6903,7 +6663,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_01005_0402Metric"
-			(at 173.99 132.3848 0)
+			(at 168.91 132.3848 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6914,7 +6674,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 170.18 133.35 0)
+			(at 165.1 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6925,7 +6685,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 170.18 133.35 0)
+			(at 165.1 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6936,7 +6696,7 @@
 			)
 		)
 		(property "Purpose" ""
-			(at 170.18 133.35 0)
+			(at 165.1 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6946,7 +6706,7 @@
 			)
 		)
 		(property "JCLPCB Part #" "C1581"
-			(at 170.18 133.35 90)
+			(at 165.1 133.35 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6957,7 +6717,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "0402F104M500NT"
-			(at 170.18 133.35 90)
+			(at 165.1 133.35 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6968,7 +6728,7 @@
 			)
 		)
 		(property "ARROW_PART_NUMBER" ""
-			(at 170.18 133.35 90)
+			(at 165.1 133.35 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6979,7 +6739,7 @@
 			)
 		)
 		(property "ARROW_PRICE-STOCK" ""
-			(at 170.18 133.35 90)
+			(at 165.1 133.35 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6990,7 +6750,7 @@
 			)
 		)
 		(property "HEIGHT" ""
-			(at 170.18 133.35 90)
+			(at 165.1 133.35 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7001,7 +6761,7 @@
 			)
 		)
 		(property "MANUFACTURER_NAME" ""
-			(at 170.18 133.35 90)
+			(at 165.1 133.35 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7012,7 +6772,7 @@
 			)
 		)
 		(property "MOUSER_PART_NUMBER" ""
-			(at 170.18 133.35 90)
+			(at 165.1 133.35 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7023,7 +6783,7 @@
 			)
 		)
 		(property "MOUSER_PRICE-STOCK" ""
-			(at 170.18 133.35 90)
+			(at 165.1 133.35 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7128,7 +6888,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 213.36 133.35 90)
+		(at 208.28 133.35 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7139,7 +6899,7 @@
 		(fields_autoplaced yes)
 		(uuid "dcb5ffa9-b67e-48e1-b012-a256a3492940")
 		(property "Reference" "C14"
-			(at 213.36 125.73 90)
+			(at 208.28 125.73 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7149,7 +6909,7 @@
 			)
 		)
 		(property "Value" "100nF/50V (10%) (NC)"
-			(at 213.36 128.27 90)
+			(at 208.28 128.27 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7159,7 +6919,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_01005_0402Metric"
-			(at 217.17 132.3848 0)
+			(at 212.09 132.3848 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7170,7 +6930,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 213.36 133.35 0)
+			(at 208.28 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7181,7 +6941,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 213.36 133.35 0)
+			(at 208.28 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7192,7 +6952,7 @@
 			)
 		)
 		(property "Purpose" ""
-			(at 213.36 133.35 0)
+			(at 208.28 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7202,7 +6962,7 @@
 			)
 		)
 		(property "JCLPCB Part #" "C1581"
-			(at 213.36 133.35 90)
+			(at 208.28 133.35 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7213,7 +6973,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "0402F104M500NT"
-			(at 213.36 133.35 90)
+			(at 208.28 133.35 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7224,7 +6984,7 @@
 			)
 		)
 		(property "ARROW_PART_NUMBER" ""
-			(at 213.36 133.35 90)
+			(at 208.28 133.35 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7235,7 +6995,7 @@
 			)
 		)
 		(property "ARROW_PRICE-STOCK" ""
-			(at 213.36 133.35 90)
+			(at 208.28 133.35 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7246,7 +7006,7 @@
 			)
 		)
 		(property "HEIGHT" ""
-			(at 213.36 133.35 90)
+			(at 208.28 133.35 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7257,7 +7017,7 @@
 			)
 		)
 		(property "MANUFACTURER_NAME" ""
-			(at 213.36 133.35 90)
+			(at 208.28 133.35 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7268,7 +7028,7 @@
 			)
 		)
 		(property "MOUSER_PART_NUMBER" ""
-			(at 213.36 133.35 90)
+			(at 208.28 133.35 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7279,7 +7039,7 @@
 			)
 		)
 		(property "MOUSER_PRICE-STOCK" ""
-			(at 213.36 133.35 90)
+			(at 208.28 133.35 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7299,6 +7059,173 @@
 			(project "Zenith"
 				(path "/f672fc14-4c64-4336-a154-20a6387a89d6/0dbb8d30-a358-4ebb-9f7a-5f6029c5a217"
 					(reference "C14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TS-1088-AR02016:TS-1088-AR02016")
+		(at 165.1 120.65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f6f955ba-75a4-449e-9e3c-932bc7833c18")
+		(property "Reference" "S1"
+			(at 165.1 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TS-1088-AR02016"
+			(at 165.1 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TS-1088-AR02016:SW_TS-1088-AR02016"
+			(at 165.1 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://snapeda.s3.amazonaws.com/datasheets/2304140030_XUNPU-TS-1088-AR02016_C720477.pdf"
+			(at 165.1 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "50mA 4mm 100MΩ 100,000 Times 12V 160gf 3mm 2mm Round Button Vertical welding SPST SMD Tactile Switches ROHS"
+			(at 165.1 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://snapeda.s3.amazonaws.com/datasheets/2304140030_XUNPU-TS-1088-AR02016_C720477.pdf"
+			(at 165.1 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Xunpu"
+			(at 165.1 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "2.0 mm"
+			(at 165.1 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "TS-1088-AR02016"
+			(at 165.1 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "Package"
+			(at 165.1 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS-1088-AR02016/Xunpu/view-part/"
+			(at 165.1 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 165.1 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "1"
+			(uuid "fb3cde8c-f813-4071-ac16-80f125180ff7")
+		)
+		(pin "2"
+			(uuid "2e768359-b6c9-498d-8129-a966d3258155")
+		)
+		(instances
+			(project "Zenith"
+				(path "/f672fc14-4c64-4336-a154-20a6387a89d6/0dbb8d30-a358-4ebb-9f7a-5f6029c5a217"
+					(reference "S1")
 					(unit 1)
 				)
 			)

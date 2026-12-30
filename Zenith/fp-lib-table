@@ -22,4 +22,5 @@
 	(lib (name "passive") (type "KiCad") (uri "${AMY}/passive.pretty") (options "") (descr ""))
 	(lib (name "power_IC") (type "KiCad") (uri "${AMY}/power_IC.pretty") (options "") (descr ""))
 	(lib (name "sensors") (type "KiCad") (uri "${AMY}/sensors.pretty") (options "") (descr ""))
+	(lib (name "TS-1088-AR02016") (type "KiCad") (uri "${KIBLIOTHEEK}/TS-1088-AR02016") (options "") (descr ""))
 )
